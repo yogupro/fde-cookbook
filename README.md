@@ -1,3 +1,5 @@
+> English | [简体中文](zh-CN/README.md) · [中文版 PDF](zh-CN/FDE实战手册.pdf)
+
 # 🧑‍🍳 The FDE Cookbook
 
 **How to become a top 1% Forward Deployed Engineer: 30 AI system design recipes, each with an app you can run, plus the customer skills code won't teach you.**
