@@ -1,6 +1,6 @@
 # AI 系统设计实战案例
 
-这是一个为期 30 天的连载系列，**英文版已发布 14/30 个案例，简体中文版已译至第 13 篇**。在 12 月 30 日之前每天都会新增一篇，此后本手册也会持续更新。
+这是一个为期 30 天的连载系列，**英文版与简体中文版均已更新至 14/30 个案例**。在 12 月 30 日之前每天都会新增一篇，此后本手册也会持续更新。
 
 每个案例都是一道真实的系统设计面试题，统一采用[七步答题法](../seven-step-answer.md)展开解答，并配有一个将这七个步骤落成代码的[可运行示例程序](../../../apps/README.md)。
 
@@ -42,7 +42,7 @@
 | 编号 | 实战案例 | 详解 | 示例程序 |
 |---|---|---|---|
 | 13 | [为 40 个团队和 3 家模型供应商设计统一的大模型网关](3-serving-and-cost/13-llm-gateway/README.md) | [📖 阅读正文](3-serving-and-cost/13-llm-gateway/README.md) | [▶ 运行示例](../../../apps/13-llm-gateway/README.md) |
-| 14 | [以每秒 2,000 次请求部署开源权重模型：需要多少张 GPU？](../../../02-engineering/recipes/3-serving-and-cost/14-gpu-fleet-sizing/README.md) | [📖 英文原文](../../../02-engineering/recipes/3-serving-and-cost/14-gpu-fleet-sizing/README.md) | [▶ 运行示例](../../../apps/14-gpu-fleet-sizing/README.md) |
+| 14 | [以每秒 2,000 次请求部署开源权重模型：需要多少张 GPU？](3-serving-and-cost/14-gpu-fleet-sizing/README.md) | [📖 阅读正文](3-serving-and-cost/14-gpu-fleet-sizing/README.md) | [▶ 运行示例](../../../apps/14-gpu-fleet-sizing/README.md) |
 | 15 | 为诊所设计一个 800 毫秒内响应的电话智能体 | 📅 12 月 15 日发布 | 12 月 15 日 |
 | 16 | 在不降低输出质量的前提下，将每月 40 万美元的模型 API 账单砍半 | 📅 12 月 16 日发布 | 12 月 16 日 |
 | 17 | 在一周内完成 5 亿条商品信息的分类与改写 | 📅 12 月 17 日发布 | 12 月 17 日 |
