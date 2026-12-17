@@ -197,4 +197,4 @@
 
 *注：本题为综合多种真实场景设计的练习题，文中所有数字均为示意估算值。*
 
-[← 案例 14](../../3-serving-and-cost/14-gpu-fleet-sizing/README.md)
+[← 案例 14](../../3-serving-and-cost/14-gpu-fleet-sizing/README.md) · [案例 16 →](../../3-serving-and-cost/16-halving-the-bill/README.md)
