@@ -19,7 +19,7 @@
 **关注我的更多动态：** [Substack](https://priyankavergadia.substack.com) · [LinkedIn](https://www.linkedin.com/in/pvergadia/) · [Instagram](https://www.instagram.com/pvergadia) · [X](https://x.com/pvergadia) · [thecloudgirl.dev](https://thecloudgirl.dev)
 
 <!-- status:start -->
-> 📅 **30 天连载系列：12 月 1 日至 30 日，每天发布一个新案例与配套示例程序。** 英文版与简体中文版均已更新至 16/30。后续还会持续更新这本手册，欢迎先点 ⭐ 收藏并常回来看看。
+> 📅 **30 天连载系列：12 月 1 日至 30 日，每天发布一个新案例与配套示例程序。** 英文版已发布 18/30，简体中文版已译至第 17 篇。后续还会持续更新这本手册，欢迎先点 ⭐ 收藏并常回来看看。
 <!-- status:end -->
 
 ![顶尖 1% FDE 的能力结构：工程能力只是露在水面上的冰山一角，水面之下是五项关键软实力](assets/top-1-percent-fde-iceberg.png)
@@ -81,8 +81,8 @@ python3 app.py
 | 14 | [部署开源权重模型以支撑每秒 2,000 次请求：需要多少张 GPU？](02-engineering/recipes/3-serving-and-cost/14-gpu-fleet-sizing/README.md) | [📖 阅读正文](02-engineering/recipes/3-serving-and-cost/14-gpu-fleet-sizing/README.md) | [▶ 运行示例](../apps/14-gpu-fleet-sizing/README.md) |
 | 15 | [为诊所设计一个 800 毫秒内响应的电话智能体](02-engineering/recipes/3-serving-and-cost/15-voice-agent-latency/README.md) | [📖 阅读正文](02-engineering/recipes/3-serving-and-cost/15-voice-agent-latency/README.md) | [▶ 运行示例](../apps/15-voice-agent-latency/README.md) |
 | 16 | [在不降低输出质量的前提下，将每月 40 万美元的模型 API 账单砍半](02-engineering/recipes/3-serving-and-cost/16-halving-the-bill/README.md) | [📖 阅读正文](02-engineering/recipes/3-serving-and-cost/16-halving-the-bill/README.md) | [▶ 运行示例](../apps/16-halving-the-bill/README.md) |
-| 17 | 在一周内完成 5 亿条商品信息的分类与改写 | 📅 12 月 17 日发布 | 12 月 17 日 |
-| 18 | 为 SaaS 产品接入 AI 功能，同时杜绝 1 万家客户之间的跨租户数据泄露 | 📅 12 月 18 日发布 | 12 月 18 日 |
+| 17 | [在一周内完成 5 亿条商品信息的分类与改写](02-engineering/recipes/3-serving-and-cost/17-batch-pipeline/README.md) | [📖 阅读正文](02-engineering/recipes/3-serving-and-cost/17-batch-pipeline/README.md) | [▶ 运行示例](../apps/17-batch-pipeline/README.md) |
+| 18 | [为 SaaS 产品接入 AI 功能，同时杜绝 1 万家客户之间的跨租户数据泄露](../02-engineering/recipes/3-serving-and-cost/18-multi-tenant-isolation/README.md) | [📖 英文原文](../02-engineering/recipes/3-serving-and-cost/18-multi-tenant-isolation/README.md) | [▶ 运行示例](../apps/18-multi-tenant-isolation/README.md) |
 
 ### 第四部分：效果评估、安全与治理
 

@@ -202,4 +202,4 @@
 
 *注：本题为综合多种真实场景设计的练习题，文中所有数字均为示意估算值。*
 
-[← 案例 15](../../3-serving-and-cost/15-voice-agent-latency/README.md)
+[← 案例 15](../../3-serving-and-cost/15-voice-agent-latency/README.md) · [案例 17 →](../../3-serving-and-cost/17-batch-pipeline/README.md)
